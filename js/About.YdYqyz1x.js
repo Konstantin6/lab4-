@@ -1,0 +1,2 @@
+import{t as o,i as r,c as t}from"./main.BJR9C9JH.js";import{I as a}from"./index.s9avOmi9.js";import{H as i}from"./Head.CwuyI8E7.js";var s=o("<div><h1>About Page");const e=()=>{return o=s(),e=o.firstChild,r(o,t(i,{title:"About Us - SolidJS",description:"Learn more about our SolidJS app"}),e),r(o,t(a,{style:{"font-size":"48px",color:"orange"}}),null),o;var o,e};export{e as default};
+//# sourceMappingURL=About.YdYqyz1x.js.map

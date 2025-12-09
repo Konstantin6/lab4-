@@ -1,0 +1,1 @@
+{"version":3,"file":"NotFound.BUcjjPd9.js","sources":["../../src/components/NotFound.tsx"],"sourcesContent":["const NotFound = () => {\n    return <h2>Page Not Found</h2>;\n};\n\nexport default NotFound;\n"],"names":["NotFound","_tmpl$"],"mappings":"qEAAA,MAAMA,EAAWA,IACbC"}
